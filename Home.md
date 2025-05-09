@@ -1,6 +1,4 @@
-Welcome to the java-project wiki!
-
-TODO:
+## TODO:
 
 ### Templates
 - Configure the button to download the blank template
